@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection {
+  background-color: #25506b;
+  color: #fafaf7;
+}
+
+body {
+  background-color: #fafaf7;
+  color: #16181d;
+}
+
+.data-label {
+  @apply font-mono text-xs uppercase tracking-widest text-graphite;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-content px-6 sm:px-10;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
