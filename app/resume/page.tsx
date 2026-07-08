@@ -18,10 +18,6 @@ export default function Resume() {
         Download resume (PDF)
       </a>
 
-      <p className="mt-3 text-xs text-graphite">
-        Replace <code className="font-mono">public/resume.pdf</code> with your
-        current resume to activate this link.
-      </p>
     </div>
   );
 }

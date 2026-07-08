@@ -16,20 +16,30 @@ export default function Contact() {
         >
           Email {profile.email}
         </a>
+
         <a
           href={profile.github}
           className="rounded-md border border-line px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-signal hover:text-signal"
         >
           GitHub profile
         </a>
-      </div>
 
-      {!profile.linkedin && (
-        <p className="mt-6 text-xs text-graphite">
-          LinkedIn link coming soon — add it to{" "}
-          <code className="font-mono">data/profile.ts</code> once ready.
-        </p>
-      )}
+        <a
+          href={profile.linkedin!}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-md border border-line px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-signal hover:text-signal"
+        >
+          LinkedIn
+        </a>
+
+        <a
+          href="tel:+994703089899"
+          className="rounded-md border border-line px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-signal hover:text-signal"
+        >
+          +994 70 308 98 99
+        </a>
+      </div>
     </div>
   );
 }

@@ -9,7 +9,7 @@ export const profile = {
     "My goal is to work as an AI Engineer specializing in applied Machine Learning, with a long-term aim of working internationally — particularly in Germany or Italy.",
   email: "aliasefoglu@gmail.com",
   github: "https://github.com/aliasefoglu",
-  linkedin: null as string | null,
+  linkedin: "https://www.linkedin.com/in/ali-huseynli-241503337/",
 };
 
 export const education = {
